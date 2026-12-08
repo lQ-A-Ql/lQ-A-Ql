@@ -1,12 +1,10 @@
 <div align="center">
   <img src="assets/profile-banner.png" width="100%" alt="" />
   <br />
-  <h1>QAQ</h1>
-  <p>数字取证 · 开源开发 · Rust</p>
   <p>
     <a href="https://github.com/lQ-A-Ql">GitHub</a> ·
     <a href="https://github.com/lQ-A-Ql/meow-detective">Meow~Detective</a> ·
-    <a href="https://aletheia.qaq-love.cn/">个人站点</a>
+    <a href="https://aletheia.qaq-love.cn/">Aletheia</a>
   </p>
 </div>
 
@@ -21,9 +19,7 @@
 ### Projects
 
 - **[Meow~Detective](https://github.com/lQ-A-Ql/meow-detective)** — 离线数字取证分析平台
-- **[MEOW](https://github.com/lQ-A-Ql/MEOW)** — Linux Volatility 3 符号表工具
 - **[meow~traffic](https://github.com/lQ-A-Ql/Gshark)** — 离线网络流量分析
-- **[ByteAlchemy](https://github.com/lQ-A-Ql/ByteAlchemy)** — 编码、加密与密钥分析工具
 
 ---
 
