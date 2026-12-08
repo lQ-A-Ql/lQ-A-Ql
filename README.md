@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png width="100%" alt="="" />
+  <img src="assets/profile-banner.png" width="100%" alt="" />
   <br />
   <h1>QAQ</h1>
   <p>数字取证 · 开源开发 · Rust</p>
